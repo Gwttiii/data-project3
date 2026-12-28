@@ -10,8 +10,8 @@
 
 ## 在线展示
 
-- **研究报告（在线版）**：<https://geo-risk-project3.app.workbuddy.host/?sharecode=H6UKJHJENC>
-- **提交版 PDF**：`report/地缘政治风险暴露与A股定价_研究报告_蓝版v5.pdf`（10 页）
+- **成果展示（WJY-项目三-地缘政治风险暴露与A股定价）**：<https://geo-risk-showcase.app.workbuddy.host/?sharecode=L7XLZDNIXD>
+- **研究报告（公开版 PDF）**：`report/地缘政治风险暴露与A股定价_研究报告_公开版.pdf`（10 页）
 - **详细版报告**：`report/项目三_研究报告_详细版.md`（不受页数限制，15 张图 + 20 余张表，含全部冻结数据）
 
 ## 目录结构
