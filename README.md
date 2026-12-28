@@ -21,7 +21,7 @@
 
 - **成果展示**：<https://wjy-project3-georisk.app.workbuddy.host/?sharecode=AZHK5ELU5Z>
 - **report/**：公开版研究报告 PDF（10 页）+ 详细版 Markdown + 全部图表
-- **code/**：p0–p5 全流水线代码（入库 → 暴露构造 → 检验 → 回测 → 推断 → 归因）
+- **code/**：数据入库、暴露构造、因子检验、组合回测、统计推断与归因代码
 - **results/**：p4 / p5 冻结结果 CSV——报告中每个数字的来源
 - **data/ 与 docs/**：数据说明与合规清单；事前登记规则（PROTOCOL）与产物 SHA256 指纹
 
