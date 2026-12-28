@@ -1,0 +1,6 @@
+﻿condition,rule,value,pass
+条件 1a：主策略全期 MDD < 消融 A 全期 MDD,点估计比较,主策略 12.43% vs A_lowF 38.60%,True
+条件 1b：dMDD（主 − A）的 Bootstrap 95% CI 不含 0,"事件块配对 Bootstrap 2,000 次（20261228）","dMDD -26.18pp，95% CI [-60.94pp, -15.68pp]",True
+条件 2a：主策略全期 Calmar > 对照 C Calmar,点估计比较,主策略 0.076 vs C 0.228,False
+条件 2b：主策略全期 Calmar > 对照 D Calmar,点估计比较,主策略 0.076 vs D 0.067,True
+Q3 判定（§1）,四项全满足→支持；否则不支持,不支持,False
