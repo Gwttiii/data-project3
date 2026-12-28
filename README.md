@@ -56,7 +56,9 @@
 └── results/                  # 冻结结果表（p4_*.csv / p5_*.csv，全部结论的数字来源）
 ```
 
-## 复现```bash
+## 复现
+
+```bash
 # 1. 数据入库与校验（需先按 data/数据说明.md 的字段口径自行导出 CSMAR 数据）
 python code/p0_ingest_csmar_xlsx.py
 python code/p0b_ingest_index_quotes.py
