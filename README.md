@@ -19,11 +19,11 @@
 
 ## 分析内容与产出
 
-- **成果展示（WJY-项目三-地缘政治风险暴露与A股定价）**：<https://wjy-project3-georisk.app.workbuddy.host/?sharecode=AZHK5ELU5Z>（交互式网页：研究设计、核心结果、结论与全部交付物导航）
-- **report/**：公开版研究报告 PDF（10 页）+ 详细版 Markdown（15 张图 + 20 余张表，含全部冻结数据）+ 全部图表；
-- **code/**：数据入库 → 事件日历 → 面板构建 → 暴露构造（E_CAR / GPRβ / GE）→ 因子检验 → 组合回测 → 统计推断 → 回撤归因全流水线代码；
-- **results/**：p4 / p5 冻结结果 CSV——报告中每个数字的来源，可逐项复核；
-- **data/ 与 docs/**：数据来源、字段口径与合规清单；事前登记规则（PROTOCOL）、产物 SHA256 指纹（lock_record）、种子台账。
+- **成果展示**：<https://wjy-project3-georisk.app.workbuddy.host/?sharecode=AZHK5ELU5Z>
+- **report/**：公开版研究报告 PDF（10 页）+ 详细版 Markdown + 全部图表
+- **code/**：p0–p5 全流水线代码（入库 → 暴露构造 → 检验 → 回测 → 推断 → 归因）
+- **results/**：p4 / p5 冻结结果 CSV——报告中每个数字的来源
+- **data/ 与 docs/**：数据说明与合规清单；事前登记规则（PROTOCOL）与产物 SHA256 指纹
 
 研究流程将事前登记、暴露构造、因子检验、费后回测与多重推断置于同一框架，便于比较可解释性与外推风险。全部结论（含负面结论：Q1 不支持、Q2 不独立、Q3 不支持）如实呈现，作为方法论演示理解，不构成投资建议。
 
